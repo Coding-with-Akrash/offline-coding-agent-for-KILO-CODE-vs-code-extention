@@ -5,8 +5,6 @@ A fully offline Orchestrator + Sub-Agent Delegation System for Kilo Code, the VS
 [![M8ven Score](https://m8ven.ai/badge/mcp/coding-with-akrash/offline-coding-agent-for-kilo-code-vs-code-extention-)](https://m8ven.ai/mcp/coding-with-akrash/offline-coding-agent-for-kilo-code-vs-code-extention-?s=readme)
 ![License](https://img.shields.io/badge/License-MIT-lightgrey)
 [![Stars](https://img.shields.io/github/stars/Coding-with-Akrash/offline-coding-agent-for-KILO-CODE-vs-code-extention?style=social)](https://github.com/Coding-with-Akrash/offline-coding-agent-for-KILO-CODE-vs-code-extention)
-![Repo Views](https://komarev.comgithub/stars/Coding-with-Akrash/offline-coding-agent-for-KILO-CODE-vs-code-extention?style=social)](https://github.com/Coding-with-Akrash/offline-coding-agent-for-KILO-CODE-vs-code-extention)
-![GitHub Downloads](https://shields.iogithub/stars/Coding-with-Akrash/offline-coding-agent-for-KILO-CODE-vs-code-extention?style=social)](https://github.com/Coding-with-Akrash/offline-coding-agent-for-KILO-CODE-vs-code-extention)
 
 ## What Is This?
 
