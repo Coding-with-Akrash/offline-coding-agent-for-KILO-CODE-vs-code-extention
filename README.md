@@ -2,6 +2,12 @@
 
 A fully offline Orchestrator + Sub-Agent Delegation System for Kilo Code, the VS Code extension. Runs entirely on local hardware via Ollama, with no external network calls, no cloud APIs, and no internet dependency. Includes an offline MCP server for workspace analysis, coding-dna habit tracking, assignment scaffolding, and semantic search — all local to your machine.
 
+[![M8ven Score](https://m8ven.ai/badge/mcp/coding-with-akrash/offline-coding-agent-for-kilo-code-vs-code-extention-)](https://m8ven.ai/mcp/coding-with-akrash/offline-coding-agent-for-kilo-code-vs-code-extention-?s=readme)
+![License](https://img.shields.io/badge/License-MIT-lightgrey)
+[![Stars](https://img.shields.io/github/stars/Coding-with-Akrash/offline-coding-agent-for-KILO-CODE-vs-code-extention?style=social)](https://github.com/Coding-with-Akrash/offline-coding-agent-for-KILO-CODE-vs-code-extention)
+![Repo Views](https://komarev.comgithub/stars/Coding-with-Akrash/offline-coding-agent-for-KILO-CODE-vs-code-extention?style=social)](https://github.com/Coding-with-Akrash/offline-coding-agent-for-KILO-CODE-vs-code-extention)
+![GitHub Downloads](https://shields.iogithub/stars/Coding-with-Akrash/offline-coding-agent-for-KILO-CODE-vs-code-extention?style=social)](https://github.com/Coding-with-Akrash/offline-coding-agent-for-KILO-CODE-vs-code-extention)
+
 ## What Is This?
 
 This repository contains an **offline-first agent system** for Kilo Code (VS Code extension). It consists of:
