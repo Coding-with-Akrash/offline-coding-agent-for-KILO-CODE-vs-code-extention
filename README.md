@@ -2,8 +2,6 @@
 
 A fully offline Orchestrator + Sub-Agent Delegation System for Kilo Code, the VS Code extension. Runs entirely on local hardware via Ollama, with no external network calls, no cloud APIs, and no internet dependency. Includes an offline MCP server for workspace analysis, coding-dna habit tracking, assignment scaffolding, and semantic search — all local to your machine.
 
-**For downloading all required binaries and model files, visit: https://github.com/Coding-with-Akrash/offline-portable-LLMs**
-
 [![M8ven Score](https://m8ven.ai/badge/mcp/coding-with-akrash-offline-coding-agent-for-kilo-code-vs-code-extentio-vquxvn)](https://m8ven.ai/mcp/coding-with-akrash-offline-coding-agent-for-kilo-code-vs-code-extentio-vquxvn?s=readme)
 
 ![Python](https://img.shields.io/badge/Python-3.8%2B-blue)
