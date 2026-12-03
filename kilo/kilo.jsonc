@@ -1,0 +1,67 @@
+{
+  "$schema": "https://app.kilo.ai/config.json",
+  "model": "ollama/qwen2.5-coder:1.5b",
+  "small_model": "ollama/qwen2.5-coder:1.5b",
+  "permission": {
+    "edit": "allow",
+    "webfetch": "allow",
+    "bash": {
+      "python -c *": "allow",
+      "pip install *": "allow",
+      "Test-Path *": "allow",
+      "Get-ChildItem *": "allow",
+      "Select-Object *": "allow",
+      "python -m *": "allow",
+      "python3 *": "allow",
+      "git diff *": "allow",
+      "head *": "allow",
+      "Write-Host *": "allow",
+      "rm *": "allow",
+      "Remove-Item *": "allow",
+      "django-admin *": "allow",
+      "python manage.py *": "allow",
+      "dir *": "allow",
+      "python \"D:\\Semester 6\\Web Development\\sessional\\CampusServiceDesk\\manage.py\" *": "allow",
+      "Get-Content *": "allow",
+      "Set-Content *": "allow",
+      "Where-Object *": "allow",
+      "ForEach-Object *": "allow",
+      "Sort-Object *": "allow",
+      "python .\\main.py *": "allow",
+      "Select-String *": "allow",
+      "git init *": "allow",
+      "git status *": "allow",
+      "node *": "allow",
+      "npm -v *": "allow",
+      "npx *": "allow",
+      "move *": "allow",
+      "git add *": "allow"
+    },
+    "external_directory": {
+      "D:\\nexa\\*": "allow"
+    }
+  },
+  "provider": {
+    "ollama": {
+      "name": "Ollama Local",
+      "options": {
+        "baseURL": "http://localhost:11434/v1",
+        "apiKey": "ollama"
+      },
+      "models": {
+        "qwen2.5-coder:1.5b": {
+          "name": "Qwen2.5 Coder 1.5B",
+          "tool_call": true
+        }
+      }
+    }
+  },
+  "agent": {
+    "ask": {
+      "model": "ollama/qwen2.5-coder:1.5b"
+    },
+    "code": {
+      "model": "ollama/qwen2.5-coder:1.5b"
+    }
+  }
+}
